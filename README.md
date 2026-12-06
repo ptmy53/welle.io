@@ -9,17 +9,20 @@ Bu fork, welle.io'nun arayüzünü **tamamen Türkçe** hale getiren `tr_TR` dil
 
 **Ne yapıldı / What was done**
 
-* Arayüzdeki 330 mesajın 329'u Türkçeye çevrildi — ana ekran, tüm ayar sayfaları, uzman ayarlar,
-  DAB program türleri, dil adları listesi ve tüm cihaz hata mesajları dahil.
-  *(329 of 330 UI messages translated — main view, all settings pages, expert settings, DAB
+* Arayüzdeki 429 kaynak metnin tamamı Türkçeye çevrildi — ana ekran, tüm ayar sayfaları, uzman
+  ayarlar, DAB program türleri, dil adları listesi ve tüm cihaz hata mesajları dahil.
+  *(All 429 UI source strings translated — main view, all settings pages, expert settings, DAB
   program types, language names and all device error messages.)*
-* Yeni dosyalar: `src/welle-gui/i18n/tr_TR.ts` (Qt Linguist kaynağı) ve derlenmiş `tr_TR.qm`.
-* Türkçe dil seçeneği: **Ayarlar → Global settings → Language → Türkçe** ("Auto" seçiliyken
-  Türkçe işletim sistemlerinde uygulama otomatik olarak Türkçe açılır).
+* Yeni dosya: `src/welle-gui/i18n/tr_TR.ts` (Qt Linguist kaynağı). `tr_TR.qm` commit edilmez;
+  derleme `lrelease` ile üretir. Kayıt: `CMakeLists.txt` ve
+  `src/welle-gui/QML/settings/GeneralSettings.qml`.
+* Türkçe dil seçeneği: **Ayarlar → Genel → Dil → Türkçe** ("Auto" seçiliyken Türkçe işletim
+  sistemlerinde uygulama otomatik olarak Türkçe açılır).
 * Türkçe'yi görmek için test edilebilir; sıfır durumda ayarlar `%APPDATA%\io.welle.welle-gui`
   yolundadır.
-* Değişiklikler `add-turkish-translation` dalındadır ve upstream algran projeye
-  [PR #962](https://github.com/AlbrechtL/welle.io/pull/962) ile gönderilmiştir.
+* Değişiklikler `add-turkish-translation-cmake` dalındadır ve güncel CMake tabanlı `master`'a
+  [PR #992](https://github.com/AlbrechtL/welle.io/pull/992) ile gönderilmiştir (eski
+  [PR #962](https://github.com/AlbrechtL/welle.io/pull/962) kapatılmıştır).
 * Windows'ta hazırlanmış derleme: sayfa sağında / üstünde **Releases** sekmesinden indirilebilir
   *(kurulum gerektmez, aç-çalıştır)*.
 
